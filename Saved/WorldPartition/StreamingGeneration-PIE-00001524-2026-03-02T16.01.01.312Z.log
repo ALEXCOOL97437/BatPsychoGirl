@@ -1,0 +1,120 @@
+[+] Containers:
+ |- [+] Container: /Game/ThirdPerson/Maps/ThirdPersonMap
+ |   |- [+] ActorDescs:
+ |   |   |- Guid:07F910834C11428DA5E3418AAFED3F66 BaseClass: NativeClass:/Script/Engine.SkyLight Name:SkyLight_UAID_B00CD162E1E722C302_1258508402 Label:SkyLight SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:13A5592D4B45FCDD3755658C1E6A46BC BaseClass:/Game/ThirdPerson/Blueprints/BP_PsychoGirlLeft.BP_PsychoGirlLeft_C NativeClass:/Script/Engine.Character Name:BP_PsychoGirlLeft_C_UAID_B00CD162E1E70FC402_1225715113 Label:BP_PsychoGirlLeft SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4945.588 Y=362.000 Z=-0.146), Max=(X=5035.000 Y=470.287 Z=180.336) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:1F057F374BFCCA871D33719340A22E5F BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1465107762 Label:Anim_RunForwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2435.108 Y=743.575 Z=-0.343), Max=(X=2549.441 Y=848.340 Z=172.797) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:3A00AA1C422CE54C0BDB60BAF471BFBB BaseClass: NativeClass:/Script/Engine.PlayerStart Name:PlayerStart_0 Label:PlayerStart SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=860.000 Y=1070.000 Z=0.013), Max=(X=940.000 Y=1150.000 Z=184.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:3D83629B42F0B0539ABDF1B9F7E932AB BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1469350763 Label:Anim_RunLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2837.662 Y=577.236 Z=-0.345), Max=(X=2970.502 Y=643.821 Z=172.465) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:44F8B47247A0D98D6F54B89651D5ADCA BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1917146651 Label:Anim_WalkLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=864.959 Y=577.284 Z=-2.525), Max=(X=950.479 Y=641.070 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:5B97F4A64FB21F77EFC44386BF705B4C BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_1 Label:TextRenderActor SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=559.900 Y=60.000 Z=225.013), Max=(X=906.054 Y=60.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:5F64023945827CC6C68F2F9824AE42DA BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1455588760 Label:Anim_RunBackwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2435.102 Y=356.544 Z=-0.336), Max=(X=2549.428 Y=461.309 Z=172.488) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:603D082F41A12D5465D2C5A48D376F67 BaseClass:/Game/ThirdPerson/Blueprints/BP_PsychoGirlRight.BP_PsychoGirlRight_C NativeClass:/Script/Engine.Character Name:BP_PsychoGirlRight_C_UAID_B00CD162E1E70EC402_1971751936 Label:BP_PsychoGirlRight SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4769.000 Y=345.023 Z=0.000), Max=(X=4839.000 Y=441.182 Z=181.045) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:63B16650408EAF9CF6CA9B8D99B3F16C BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1913254650 Label:Anim_WalkForwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=451.173 Y=767.448 Z=-2.526), Max=(X=534.606 Y=853.110 Z=175.506) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:64D0544243533C8C5254E596BB5FBDFE BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1909407649 Label:Anim_WalkForwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=865.378 Y=766.862 Z=-2.524), Max=(X=948.819 Y=852.534 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:6BAF4DDD444C60371492D3919DB42C97 BaseClass: NativeClass:/Script/Engine.WorldDataLayers Name:WorldDataLayers Label:WorldDataLayers SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:6C4E645140978D4E15535D9451B5D749 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E7FFC302_1588197295 Label:Anim_WalkBackward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=660.670 Y=367.968 Z=-2.518), Max=(X=725.357 Y=453.898 Z=175.643) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:743D86FB496589310B7466B52F92CFE6 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E7FEC302_1847992119 Label:Anim_WalkForward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=660.880 Y=767.173 Z=-2.526), Max=(X=725.506 Y=853.093 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:745A095B4BA4E157E4537FA63F5B7B43 BaseClass: NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_2 Label:SM_ChamferCube SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=1100.000 Y=2000.000 Z=0.013), Max=(X=1200.000 Y=2100.000 Z=100.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:84C2BC3B4AF124B0B3BA77854353C256 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70CC402_1312260586 Label:Anim_RunForward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2675.810 Y=739.679 Z=-0.344), Max=(X=2742.006 Y=872.421 Z=172.796) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:8D955E8048F36518E446D28C383FF6CF BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_UAID_B00CD162E1E70EC402_1543640935 Label:TextRenderActor3 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4769.900 Y=80.000 Z=225.013), Max=(X=5087.208 Y=80.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:A3B33FEF4B59EF0804D4CAAFD7A31234 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1450801759 Label:Anim_RunBackwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2850.560 Y=356.575 Z=-0.354), Max=(X=2964.900 Y=461.326 Z=172.485) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:A749755C4144FEDA962A828BB835398D BaseClass: NativeClass:/Script/Engine.SkyAtmosphere Name:SkyAtmosphere_UAID_B00CD162E1E722C302_1259247404 Label:SkyAtmosphere SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:A9E686E046B64A3ABFFBEF8CF2F95553 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70CC402_1429339587 Label:Anim_RunBackward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2675.497 Y=332.223 Z=-0.341), Max=(X=2741.764 Y=465.214 Z=172.401) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:ADAFA2B14C65B4278925B08358B80F0B BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1471833764 Label:Anim_RunRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2429.747 Y=577.226 Z=-0.342), Max=(X=2562.339 Y=644.060 Z=172.797) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:BD9417B946B6BEE6B6DBFCA4D1F115DE BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1905169648 Label:Anim_WalkBackwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=464.561 Y=367.784 Z=-2.516), Max=(X=551.345 Y=452.462 Z=175.543) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:C842BEF84C519D2B3D9E89878C0952D0 BaseClass: NativeClass:/Script/Engine.ExponentialHeightFog Name:ExponentialHeightFog_UAID_B00CD162E1E722C302_1259962406 Label:ExponentialHeightFog SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:CD6C8FB84EF90844DD7CCBB130E853B7 BaseClass: NativeClass:/Script/Engine.DirectionalLight Name:DirectionalLight_UAID_B00CD162E1E722C302_1258903403 Label:DirectionalLight SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=-4398046511104.000 Y=-4398046511104.000 Z=-4398046511104.000), Max=(X=4398046511104.000 Y=4398046511104.000 Z=4398046511104.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:DC0F584C4069A49501793996CFA00C7E BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_UAID_B00CD162E1E70BC402_1820563407 Label:TextRenderActor2 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2589.900 Y=70.000 Z=225.013), Max=(X=2849.515 Y=70.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:E5A92A7D441F51302F0C318A59649215 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1901044647 Label:Anim_WalkBackwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=849.238 Y=357.779 Z=-2.517), Max=(X=936.016 Y=442.450 Z=175.644) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:EC7F4C50436EAED6DCDD45A209C12917 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1919197652 Label:Anim_WalkRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=449.501 Y=577.287 Z=-2.525), Max=(X=535.023 Y=641.752 Z=175.356) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:F1924B8D48954B30891B2DB6A694F9CC BaseClass: NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_1 Label:SM_Cube SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=-50.000), Max=(X=12000.000 Y=9000.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:1 FolderPath:Playground FolderGuid:C73F09FC4215536B1DCE2A9E0A830C70
+ |   |   |- Guid:F5FD6E59422F41B29E2A21AFC7B40F32 BaseClass: NativeClass:/Script/Engine.VolumetricCloud Name:VolumetricCloud_UAID_B00CD162E1E722C302_1259592405 Label:VolumetricCloud SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- Guid:FF5AC12743DF8ADEDB628A8B9053A562 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1462239761 Label:Anim_RunForwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2850.571 Y=743.584 Z=-0.341), Max=(X=2964.898 Y=848.352 Z=172.695) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |- [+] Clusters:
+ |   |   |- [+] [  0]
+ |   |   |   |- Guid:6BAF4DDD444C60371492D3919DB42C97 BaseClass: NativeClass:/Script/Engine.WorldDataLayers Name:WorldDataLayers Label:WorldDataLayers SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  1]
+ |   |   |   |- Guid:603D082F41A12D5465D2C5A48D376F67 BaseClass:/Game/ThirdPerson/Blueprints/BP_PsychoGirlRight.BP_PsychoGirlRight_C NativeClass:/Script/Engine.Character Name:BP_PsychoGirlRight_C_UAID_B00CD162E1E70EC402_1971751936 Label:BP_PsychoGirlRight SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4769.000 Y=345.023 Z=0.000), Max=(X=4839.000 Y=441.182 Z=181.045) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  2]
+ |   |   |   |- Guid:84C2BC3B4AF124B0B3BA77854353C256 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70CC402_1312260586 Label:Anim_RunForward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2675.810 Y=739.679 Z=-0.344), Max=(X=2742.006 Y=872.421 Z=172.796) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  3]
+ |   |   |   |- Guid:E5A92A7D441F51302F0C318A59649215 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1901044647 Label:Anim_WalkBackwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=849.238 Y=357.779 Z=-2.517), Max=(X=936.016 Y=442.450 Z=175.644) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  4]
+ |   |   |   |- Guid:5B97F4A64FB21F77EFC44386BF705B4C BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_1 Label:TextRenderActor SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=559.900 Y=60.000 Z=225.013), Max=(X=906.054 Y=60.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  5]
+ |   |   |   |- Guid:CD6C8FB84EF90844DD7CCBB130E853B7 BaseClass: NativeClass:/Script/Engine.DirectionalLight Name:DirectionalLight_UAID_B00CD162E1E722C302_1258903403 Label:DirectionalLight SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=-4398046511104.000 Y=-4398046511104.000 Z=-4398046511104.000), Max=(X=4398046511104.000 Y=4398046511104.000 Z=4398046511104.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  6]
+ |   |   |   |- Guid:EC7F4C50436EAED6DCDD45A209C12917 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1919197652 Label:Anim_WalkRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=449.501 Y=577.287 Z=-2.525), Max=(X=535.023 Y=641.752 Z=175.356) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  7]
+ |   |   |   |- Guid:5F64023945827CC6C68F2F9824AE42DA BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1455588760 Label:Anim_RunBackwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2435.102 Y=356.544 Z=-0.336), Max=(X=2549.428 Y=461.309 Z=172.488) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  8]
+ |   |   |   |- Guid:DC0F584C4069A49501793996CFA00C7E BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_UAID_B00CD162E1E70BC402_1820563407 Label:TextRenderActor2 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2589.900 Y=70.000 Z=225.013), Max=(X=2849.515 Y=70.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [  9]
+ |   |   |   |- Guid:FF5AC12743DF8ADEDB628A8B9053A562 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1462239761 Label:Anim_RunForwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2850.571 Y=743.584 Z=-0.341), Max=(X=2964.898 Y=848.352 Z=172.695) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 10]
+ |   |   |   |- Guid:6C4E645140978D4E15535D9451B5D749 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E7FFC302_1588197295 Label:Anim_WalkBackward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=660.670 Y=367.968 Z=-2.518), Max=(X=725.357 Y=453.898 Z=175.643) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 11]
+ |   |   |   |- Guid:BD9417B946B6BEE6B6DBFCA4D1F115DE BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1905169648 Label:Anim_WalkBackwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=464.561 Y=367.784 Z=-2.516), Max=(X=551.345 Y=452.462 Z=175.543) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 12]
+ |   |   |   |- Guid:44F8B47247A0D98D6F54B89651D5ADCA BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1917146651 Label:Anim_WalkLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=864.959 Y=577.284 Z=-2.525), Max=(X=950.479 Y=641.070 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 13]
+ |   |   |   |- Guid:ADAFA2B14C65B4278925B08358B80F0B BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1471833764 Label:Anim_RunRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2429.747 Y=577.226 Z=-0.342), Max=(X=2562.339 Y=644.060 Z=172.797) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 14]
+ |   |   |   |- Guid:C842BEF84C519D2B3D9E89878C0952D0 BaseClass: NativeClass:/Script/Engine.ExponentialHeightFog Name:ExponentialHeightFog_UAID_B00CD162E1E722C302_1259962406 Label:ExponentialHeightFog SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 15]
+ |   |   |   |- Guid:13A5592D4B45FCDD3755658C1E6A46BC BaseClass:/Game/ThirdPerson/Blueprints/BP_PsychoGirlLeft.BP_PsychoGirlLeft_C NativeClass:/Script/Engine.Character Name:BP_PsychoGirlLeft_C_UAID_B00CD162E1E70FC402_1225715113 Label:BP_PsychoGirlLeft SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4945.588 Y=362.000 Z=-0.146), Max=(X=5035.000 Y=470.287 Z=180.336) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 16]
+ |   |   |   |- Guid:F1924B8D48954B30891B2DB6A694F9CC BaseClass: NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_1 Label:SM_Cube SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=-50.000), Max=(X=12000.000 Y=9000.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:1 FolderPath:Playground FolderGuid:C73F09FC4215536B1DCE2A9E0A830C70
+ |   |   |- [+] [ 17]
+ |   |   |   |- Guid:A9E686E046B64A3ABFFBEF8CF2F95553 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70CC402_1429339587 Label:Anim_RunBackward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2675.497 Y=332.223 Z=-0.341), Max=(X=2741.764 Y=465.214 Z=172.401) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 18]
+ |   |   |   |- Guid:63B16650408EAF9CF6CA9B8D99B3F16C BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1913254650 Label:Anim_WalkForwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=451.173 Y=767.448 Z=-2.526), Max=(X=534.606 Y=853.110 Z=175.506) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 19]
+ |   |   |   |- Guid:F5FD6E59422F41B29E2A21AFC7B40F32 BaseClass: NativeClass:/Script/Engine.VolumetricCloud Name:VolumetricCloud_UAID_B00CD162E1E722C302_1259592405 Label:VolumetricCloud SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 20]
+ |   |   |   |- Guid:A749755C4144FEDA962A828BB835398D BaseClass: NativeClass:/Script/Engine.SkyAtmosphere Name:SkyAtmosphere_UAID_B00CD162E1E722C302_1259247404 Label:SkyAtmosphere SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 21]
+ |   |   |   |- Guid:07F910834C11428DA5E3418AAFED3F66 BaseClass: NativeClass:/Script/Engine.SkyLight Name:SkyLight_UAID_B00CD162E1E722C302_1258508402 Label:SkyLight SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 22]
+ |   |   |   |- Guid:8D955E8048F36518E446D28C383FF6CF BaseClass: NativeClass:/Script/Engine.TextRenderActor Name:TextRenderActor_UAID_B00CD162E1E70EC402_1543640935 Label:TextRenderActor3 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=4769.900 Y=80.000 Z=225.013), Max=(X=5087.208 Y=80.000 Z=375.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 23]
+ |   |   |   |- Guid:64D0544243533C8C5254E596BB5FBDFE BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E701C402_1909407649 Label:Anim_WalkForwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=865.378 Y=766.862 Z=-2.524), Max=(X=948.819 Y=852.534 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 24]
+ |   |   |   |- Guid:3D83629B42F0B0539ABDF1B9F7E932AB BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1469350763 Label:Anim_RunLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2837.662 Y=577.236 Z=-0.345), Max=(X=2970.502 Y=643.821 Z=172.465) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 25]
+ |   |   |   |- Guid:743D86FB496589310B7466B52F92CFE6 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E7FEC302_1847992119 Label:Anim_WalkForward01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=660.880 Y=767.173 Z=-2.526), Max=(X=725.506 Y=853.093 Z=175.571) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 26]
+ |   |   |   |- Guid:3A00AA1C422CE54C0BDB60BAF471BFBB BaseClass: NativeClass:/Script/Engine.PlayerStart Name:PlayerStart_0 Label:PlayerStart SpatiallyLoaded:0 Bounds:IsValid=true, Min=(X=860.000 Y=1070.000 Z=0.013), Max=(X=940.000 Y=1150.000 Z=184.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 27]
+ |   |   |   |- Guid:A3B33FEF4B59EF0804D4CAAFD7A31234 BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1450801759 Label:Anim_RunBackwardLeft01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2850.560 Y=356.575 Z=-0.354), Max=(X=2964.900 Y=461.326 Z=172.485) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 28]
+ |   |   |   |- Guid:745A095B4BA4E157E4537FA63F5B7B43 BaseClass: NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_2 Label:SM_ChamferCube SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=1100.000 Y=2000.000 Z=0.013), Max=(X=1200.000 Y=2100.000 Z=100.013) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |   |   |- [+] [ 29]
+ |   |   |   |- Guid:1F057F374BFCCA871D33719340A22E5F BaseClass: NativeClass:/Script/Engine.SkeletalMeshActor Name:SkeletalMeshActor_UAID_B00CD162E1E70DC402_1465107762 Label:Anim_RunForwardRight01 SpatiallyLoaded:1 Bounds:IsValid=true, Min=(X=2435.108 Y=743.575 Z=-0.343), Max=(X=2549.441 Y=848.340 Z=172.797) RuntimeGrid:None EditorOnly:0 RuntimeOnly:0 HLODRelevant:0
+ |- ContainerInstances:
+ |- [+] MainContainer:
+ |   |-        ID: 0x0000000000000000
+ |   |-    Bounds: IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000)
+ |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |   |- Container: /Game/ThirdPerson/Maps/ThirdPersonMap
+----------------------------------------------------------------------------------------------------------------
+ThirdPersonMap - Persistent Level
+----------------------------------------------------------------------------------------------------------------
+Always loaded Actor Count: 37 
+
+----------------------------------------------------------------------------------------------------------------
+ThirdPersonMap - Runtime Spatial Hash - Streaming Grid - MainGrid
+----------------------------------------------------------------------------------------------------------------
+            Origin: X=0.000 Y=0.000 Z=0.000
+         Cell Size: 12800
+      World Bounds: IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000)
+     Loading Range: 25600.00
+Block Slow Loading: No
+ ClientOnlyVisible: No
+
+[+] Grid Levels: 1
+ |- Level  0: Cell Count    0 | Cell Size   12800 | Actor Count    0 (0.0%)
+
+[+] Content of Grid Level 0
+
